@@ -1,0 +1,6 @@
+{
+  "name": "不良仓物料处理系统",
+  "description": "用于工厂仓库的不良物料登记、处理、报废及统计查询的纯前端管理系统",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
